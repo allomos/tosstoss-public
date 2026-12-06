@@ -1,7 +1,7 @@
 {
   "name": "tosstoss",
   "version": "0.2.0",
-  "description": "投桃 Tosstoss — 局域网内互传文件的 Web 应用",
+  "description": "投桃 Tosstoss — 在浏览器里互传文件，同一网络内和互联网上都能用",
   "main": "server.js",
   "type": "commonjs",
   "scripts": {
