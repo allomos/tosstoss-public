@@ -4,8 +4,9 @@
   "folders": [
     "tosstoss-public"
   ],
+  "holder": "tosstoss-description-fix",
   "id": "A01-jar359",
   "iteration": "I01",
-  "state": "ready",
+  "state": "in_progress",
   "title": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网"
 }
