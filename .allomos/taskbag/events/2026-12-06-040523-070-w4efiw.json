@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T04:05:23Z",
+  "via": "alm",
+  "command": "shared",
+  "kind": "project",
+  "id": "tosstoss",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "af440727-b689-446c-a263-1c5a92082b4c",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "shared_through",
+      "to": "events/2026-12-06-035402-074-kavg8c.json"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "15f671325b3be1b83efde9c35deead1d8bef487d1623935f4618826faa1922c6",
+    "value": "be5e5dab440443b276e990bac56116e0d9bfacfc36116f09859c3b42c2ca158d231db251ecba064a8dc1bf670269089c8bc06cb7e136d5ac73fa6585696d260e"
+  }
+}
