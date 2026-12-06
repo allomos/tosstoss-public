@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-06T04:05:14Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "af440727-b689-446c-a263-1c5a92082b4c",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网"
+    },
+    {
+      "field": "area",
+      "to": "A01"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "difficulty",
+      "to": 2
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "description",
+      "to": "**结果**\n仓库的介绍文字说对投桃现在能做的事：除了局域网，还能通过公网版在互联网上传文件（广场、房间码、二维码）。外部读者在 GitHub 和 README 上看到的不再是\"只能局域网\"的旧说法。\n\n**完成标准**\n- README.md 开头一句和简介改成如实的说法：局域网内自动发现，也可以经公网版 https://tosstoss.mypals.workers.dev 跨网络传文件（广场、房间）。\n- README 里说明两种用法：本地运行（`npm start`，局域网）和公网版（Cloudflare 部署）；\"启动\"一节不再暗示只能局域网用。\n- GitHub 仓库描述（现为 \"投桃 Tosstoss — send files between devices on the same network, from the browser\"）改成如实的说法，例如 \"send files between devices — on the same network or over the internet, from the browser\"。\n- 通读 README 其余部分和 package.json 的 description，没有别处还写着\"只能局域网\"。\n\n**备注**\n- 来源：Allomos 的 A07-city987（外部审核者几秒内看懂 Allomos）把 `allomos/tosstoss-public` 列为样例项目，发现这两处描述过时（2026-12-06）。\n- 待批准者决定：改 GitHub 仓库描述是对外操作（`gh repo edit --description`），要先经批准者同意。提议：同意按上面的写法改。\n- 目标任务 A01-01 的标题也写着\"局域网内\"，那是当初的目标原话，不在本任务里改。\n"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "431f141e2bccf1161fc3aeddbfdc17fe6f529dc870f5da396535cab62baa8232",
+    "value": "2cbed5c5de6bc9d24119334f82fdd2f10c6386475738dbd44dc42f5ba145d78bab8a65fb1a0d48e50d9409438ab1abc4e9a4806e3dae2cbb6fac6225e9738904"
+  }
+}
