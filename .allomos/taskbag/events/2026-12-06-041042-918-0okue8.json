@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-06T04:10:42Z",
+  "by": "tosstoss-description-fix",
+  "via": "alm",
+  "command": "wait",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "af440727-b689-446c-a263-1c5a92082b4c",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "ff7b5f223af1e9a96e95e63dd100421da6bbf79f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "state",
+      "from": "in_progress",
+      "to": "waiting"
+    },
+    {
+      "field": "waiting_on",
+      "to": "在 GitHub 打开 allomos/tosstoss-public：仓库描述和 README 开头写着可以在互联网上传文件（公网版、房间、广场），没有“只能局域网”的说法"
+    },
+    {
+      "field": "reason",
+      "to": "在 GitHub 打开 allomos/tosstoss-public：仓库描述和 README 开头写着可以在互联网上传文件（公网版、房间、广场），没有“只能局域网”的说法"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "d411b5e7fb263af688d1229539fa0a7a6ee55e0f894062a07d24e8cf007e183d",
+    "value": "81b014e3a7a691d52bccfec5ddd0c833dd82ef679ea5be78aaf24ca4a437ccfe5268098830a75e6794156538524688103dcf10c72277491fa0c9a678296f860b"
+  }
+}
