@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-06T03:54:02Z",
+  "by": "p-fpy5uv",
+  "via": "app",
+  "command": "connect project folder",
+  "kind": "project",
+  "id": "tosstoss",
+  "actor": {
+    "person": "p-fpy5uv"
+  },
+  "changes": [
+    {
+      "field": "project_folders",
+      "to": [
+        {
+          "name": "tosstoss-public",
+          "path": "."
+        }
+      ]
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "99bc0f701099107ed7fb289613db66755235875b6055681ff2cd4d8e724a4b0a",
+    "value": "396ff1dd5cd5c61ed2e9ce4e9baeb4313405cb08e0a687b6ecb9d680017c3c7b14b7c62cda38ac39ffba4ab378d9a7b366b0f7768ca5bc6b7831555c801d940b"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-06T03:54:02Z",
+  "via": "app",
+  "command": "init",
+  "kind": "project",
+  "id": "tosstoss",
+  "changes": [
+    {
+      "field": "format",
+      "to": "allomos/9"
+    },
+    {
+      "field": "labels",
+      "to": [
+        {
+          "built_in": true,
+          "meaning": "The agent built it and its checks passed on the computer where it worked.",
+          "name": "locally verified by agent"
+        },
+        {
+          "built_in": true,
+          "meaning": "The agent deployed it (with the approver's approval) and checked it live.",
+          "name": "deployed and verified by agent"
+        },
+        {
+          "built_in": true,
+          "meaning": "A person checked it by hand on their own computer (the human check).",
+          "name": "locally verified by human"
+        },
+        {
+          "built_in": true,
+          "meaning": "A person checked it by hand in the deployed app (the human check).",
+          "name": "deployed and verified by human"
+        },
+        {
+          "built_in": true,
+          "meaning": "An agent decided things here that wait for review.",
+          "name": "AI decisions to review"
+        }
+      ]
+    },
+    {
+      "field": "name",
+      "to": "tosstoss"
+    },
+    {
+      "field": "task_language",
+      "to": "ui"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": null,
+    "value": "28d12be818b270a51fbbf195a6d95654d030cc0878aae2b485d2f83e8cc1cdb22082a43c573c9de7d82bc793da21cfd46f980a6883bc8791edd5a0dbd603000c"
+  }
+}

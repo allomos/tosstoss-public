@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-06T03:55:51Z",
+  "via": "alm",
+  "command": "add iteration",
+  "kind": "iteration",
+  "id": "I02",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "name",
+      "to": "v0.2 手机可用与体验完善"
+    },
+    {
+      "field": "order",
+      "to": 2
+    },
+    {
+      "field": "release",
+      "to": "v0.2"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "91eaf3f277e4c9ed4582d09d4e763368b1785d3d7f7c63f8a65daa97dd4783bb",
+    "value": "f7ca4585511cffefc731bad7e1d99f283152d7e16c78a97b74f3918640e4968e08939f33ddfc45de9718f6ebefa3db31c456043b02d64964ac9f2c2ebec0d30e"
+  }
+}

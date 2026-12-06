@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:08Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A02-04",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**结果.** 公网（Cloudflare）版有一个“在网络上显示我”的开关，默认关闭：关闭时同一公网 IP 的其他设备看不到我、不能给我发文件，我仍能看到并发给公开的设备；加入房间码后在房间内总是可见。\n\n**完成标准.** 默认打开页面时别的设备列表里没有我；打开开关后出现；选择刷新后保留。局域网 npm start 版不受影响。\n\n**备注.** 使用者 2026-10-18 提出（“do not show me on the internet，默认不显示”）。“隐藏时仍可发送、房间内总是可见”是 AI 的理解，待使用者确认。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "3d10824a2ff83fa497cc18ad7cd2bc546f20574c0610b68882ab8becec4a70a0",
+    "value": "b8e2b7d3c82eda1284d4c0b1d85afdc140afe7566963d3b1e88a11ff0fd5488036a3bf7daeebe8fdc3dc12e17e0fd0fee2449a6239eb15e8f98a16f5a4d8ce0a"
+  }
+}

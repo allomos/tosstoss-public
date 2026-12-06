@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-06T03:56:51Z",
+  "by": "claude-plaza",
+  "via": "alm",
+  "command": "handoff",
+  "kind": "task",
+  "id": "A02-06",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "handoff_note",
+      "to": "等使用者在两台不同网络的真实设备上试广场（步骤见“等待内容”）；代码已部署，不用再合并或部署。\n\n（从旧交接 2026-10-18-0452-claude-plaza.md 搬来；作者 claude-plaza。交接写于合并和部署之前，任务的等待内容后来写明：已部署两个公网版本，2026-10-18。）\n\n**What changed.** On the internet version, \"谁能看到我\" now offers 局域网内公开 (the default) / 广场 / 下线. 隐身 is gone. The plaza runs in worker/index.js: `?plaza=1` puts a device on the Hub `plaza:N`, which holds 200 at most. Offers must be answered with `file-answer`. Signals are dropped. Files are capped at 20 MB, and each device may offer at most 20 per minute. A setTimeout keeps the Hub awake while an offer waits for an answer, and the Hub withdraws the offer after 65 s. On the page: transfer.js handles the asking / waiting state and the 接收 / 拒绝 buttons. app.js stores the choice in localStorage `tosstoss.place`.\n\n**Checked.** `npm test` passes. `npm run test:cf` passes against both dev:cf and dev:cf:unlimited (16 pass, 1 skipped). The new test \"quiet wait\" fails when the keep-awake timer is removed. In the browser preview, with two origins both in the plaza: accepting after a 15 s wait delivered the file intact, 拒绝 showed \"对方没有接收\" to the sender, and switching back to 局域网内公开 took the device out of the plaza.\n\n**Working branch:** `claude/plaza` (commit 5aaad17).\n\n**Open.** A02-04 (\"默认不显示我\") is replaced by this change, but it is held by claude-cloudflare, so the note could not be added. Whoever holds it should note that or drop it."
+    },
+    {
+      "field": "description",
+      "from": "**结果.** 公网版“谁能看到我”改为三选一：**局域网内公开**（原“对网络公开”，默认）/ **广场** / **下线**；去掉“隐身”。选“广场”后，所有选了广场的设备不论在哪个网络都互相可见，可以互发文件。\n\n**完成标准.**\n- 两台不同网络（不同公网 IP）的设备都选“广场”后互相看到，能传文件。\n- 广场里收到文件先询问：接收方点“接收”才开始传，点“拒绝”或 60 秒不理则不传，发送方看到原因。服务器在对方接收前不转发任何文件内容。\n- 广场里不直连（不暴露 IP），都经服务器；每个文件最大 20 MB（不限大小版也一样）。\n- 一个广场最多 200 人，满了自动进入下一个广场分片。每台设备每分钟最多发起 20 个文件。\n- 选择刷新后保留；房间内不受影响；局域网 npm start 版只有“在线 / 下线”。\n- `npm test` 与 `npm run test:cf` 通过。\n\n**备注.** 使用者 2026-10-18 提出（“增加广场功能。另外把现在的‘对网络公开’改为‘局域网内公开’，‘隐身’功能去掉”）。去掉隐身后，A02-04（默认不显示我）的做法被取代。\n",
+      "to": "**结果.** 公网版“谁能看到我”改为三选一：**局域网内公开**（原“对网络公开”，默认）/ **广场** / **下线**；去掉“隐身”。选“广场”后，所有选了广场的设备不论在哪个网络都互相可见，可以互发文件。\n\n**完成标准.**\n- 两台不同网络（不同公网 IP）的设备都选“广场”后互相看到，能传文件。\n- 广场里收到文件先询问：接收方点“接收”才开始传，点“拒绝”或 60 秒不理则不传，发送方看到原因。服务器在对方接收前不转发任何文件内容。\n- 广场里不直连（不暴露 IP），都经服务器；每个文件最大 20 MB（不限大小版也一样）。\n- 一个广场最多 200 人，满了自动进入下一个广场分片。每台设备每分钟最多发起 20 个文件。\n- 选择刷新后保留；房间内不受影响；局域网 npm start 版只有“在线 / 下线”。\n- `npm test` 与 `npm run test:cf` 通过。\n\n**备注.** 使用者 2026-10-18 提出（“增加广场功能。另外把现在的‘对网络公开’改为‘局域网内公开’，‘隐身’功能去掉”）。去掉隐身后，A02-04（默认不显示我）的做法被取代。\n\n## Evidence\n\n- 2026-12-06, claude-plaza: 已部署两个公网版本（tosstoss 和 unlimited），2026-10-18（据旧任务的等待内容）；不要重复部署\n"
+    },
+    {
+      "field": "handed_off_by",
+      "to": "claude-plaza"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "5473ca390e06891695d8d6cb0b86f1498aaacc2da71eda8945e2c83ed86abf58",
+    "value": "9a48f841176d441928d44b21884837de8d7480fdc55184fb0742287135f4b646fa1995658f4d937db4eab36eb50f08f770f737fe9759ab4f3591d731e884a506"
+  }
+}

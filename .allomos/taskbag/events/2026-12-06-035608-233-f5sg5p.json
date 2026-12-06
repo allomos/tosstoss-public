@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:08Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A01-03",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**Outcome.** 对照规格验收标准 1–7 试用 v0.2，写下让这个人试用的步骤。\n\n**Done means.** 全部自动化测试通过；手机宽度检查通过；试用步骤写入完成步骤。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "1411978f2e59dab50fb669c3f44fb44fddc6302db1b986d81025f78ef3baf2ac",
+    "value": "93917057c9bc4ee2fe6a9539fdb39dbb9ea38c802ef111dfd6afa0aaefc8861a759848148227a37c9207b53a1a09ae4f21c9afa7f82c5910826ba723768d290c"
+  }
+}

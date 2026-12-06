@@ -1,5 +1,9 @@
 {
   "area": "A01",
+  "folders": [
+    "tosstoss-public"
+  ],
+  "handoff_note": "等使用者亲手试用：按 A01-03 的步骤在真实手机和另一台电脑上试勾选、发送、自动接收、下线和改名。\n\n（从旧交接 2026-10-17-1504-claude-tosstoss-goal.md 搬来，写于 2026-10-17/18；作者 claude/tosstoss-goal。）\n\n- **Run mode:** quiet（使用者在 Allomos 中开始目标时选择，2026-10-17）。\n- **状态（2026-10-18）：** 目标 A01-01 等使用者试用（步骤见 A01-03），最好在真实手机上。其他任务都已完成（quiet 模式下未经人工检查结束，每个任务都附检查步骤）。\n- **如果使用者报告问题：** 每个问题在新迭代（v0.3）加一个任务，排期、ready，再做。\n- main 上的发布：标签 `v0.1`、`v0.2`。`npm test` 当时 8 项通过（presence、relay、回执/失败、200MB 发给两台接收端）。\n- 代码：server.js（静态文件、WebSocket 在线列表、文件中转，每次传输保留到每个接收端确认最后一个字节）；public/app.js（连接、设备、勾选、下线）；public/transfer.js（发送队列、8MB 回执窗口、自动接收 + 保存）；public/names.js（水果名字、改名）。\n- 当时“没有运行的服务、没有 Git 远端”已过时：现在的远端和 Cloudflare 部署见 project-notes.md。",
   "id": "A01-01",
   "state": "waiting",
   "title": "Goal: 投桃 Tosstoss——局域网内打开网页即可互相发现、勾选对方、发送文件并自动接收的 Web 应用",

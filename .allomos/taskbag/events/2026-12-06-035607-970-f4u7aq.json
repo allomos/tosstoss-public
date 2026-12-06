@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-06T03:56:07Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A01-01",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "Goal: 投桃 Tosstoss——局域网内打开网页即可互相发现、勾选对方、发送文件并自动接收的 Web 应用"
+    },
+    {
+      "field": "area",
+      "to": "A01"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "d8bb786e876facbecc6d3b5a7e53d4624a046e96a65f988c0841698eaf7207bf",
+    "value": "c1b48ca351c61a031ff782cb9894b79196dbf7316cb91f4975b7b01f0d69487de71c2575dd2ae0b075879ce470436d4aa6f8eda85ed16ee5449f24cdf0d3750e"
+  }
+}

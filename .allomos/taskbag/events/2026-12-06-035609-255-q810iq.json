@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:09Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A03-01",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**Outcome.** 单页界面：在线设备列表（复选框）、文件框（点击选择或拖放）、“发送”按钮、“下线/上线”按钮，标题“投桃 Tosstoss”。\n\n**Done means.** 在浏览器中打开，两个标签页互相出现在列表中；勾选、选文件、拖放、下线/上线可操作。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "ae4bcdba8906c9ee067c837cb4d501776e107774e616016737421b2b7bb264f6",
+    "value": "4f213fb980905201317f35a9bd6293d36f85f2aab164944fce1fff81d5f08b540d74d2e15cd36db29052f25310d5350297260988bc0bfb7a111ba45c8c424a0b"
+  }
+}

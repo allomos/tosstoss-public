@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-06T03:56:35Z",
+  "via": "alm",
+  "command": "plan",
+  "kind": "task",
+  "id": "A01-01",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "iteration",
+      "from": "I01"
+    },
+    {
+      "field": "reason",
+      "to": "Unplanned in the old taskbag (allomos/4)"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "7be08714a705c9b1879d89fbfbf6eef5ee49440cd22b75250162087f03d8c01d",
+    "value": "8114c9e6e314bdf57f9130adb1126c7c7c0e0027d04fee09dfedcef3787336fdf9213e155ede00b384e01407873300636bb0eae15f692a89745fbdd33603a103"
+  }
+}

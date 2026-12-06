@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-06T03:56:17Z",
+  "by": "claude/tosstoss-goal",
+  "via": "alm",
+  "command": "label",
+  "kind": "task",
+  "id": "A03-02",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "labels",
+      "to": [
+        "locally verified"
+      ]
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "a227289b255a6884a3ae530d15c96c55f2cfa696762357b3df1cbc114f8a4abd",
+    "value": "da8dc7ae4aa2ed5b800e7be2732130a742e8b0401f47a6695a796236daee5dd4900b66fa2a829f5a6dc5813df14b1a74bbc620b650a08f52222141f54ed7bf05"
+  }
+}

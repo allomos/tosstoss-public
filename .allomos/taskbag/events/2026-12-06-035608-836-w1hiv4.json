@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:08Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A02-05",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**结果.** https://tosstoss.mypals.workers.dev 每个文件最大 20 MB（服务器也会拦截，改网页绕不过去）；专用网址 tosstoss-ein9…nd8.mypals.workers.dev 不限大小。\n\n**完成标准.** 默认网址选择超过 20 MB 的文件时提示并不加入；服务器拒绝超限的文件和谎报大小的发送；专用网址能传 200 MB 文件。\n\n**备注.** 使用者 2026-10-18 提出。上限按单个文件计。专用网址只靠网址难猜来保密，知道网址的人都能用。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "cbac2c3623460b6cdba41887f9da882598cac97ce0834f67aa9b5a12f8555f66",
+    "value": "33dadd7fcfb07d3493d7fa972e4021f41a28c398679c6a7657f3da979f32a9afbbd1433d9bbb1bc963de25fdd044437e80c67de567d0f05ec70e4093c12fdb02"
+  }
+}
