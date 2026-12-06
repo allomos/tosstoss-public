@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-06T03:56:19Z",
+  "by": "claude-direct-hint",
+  "via": "alm",
+  "command": "label",
+  "kind": "task",
+  "id": "A04-04",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "labels",
+      "to": [
+        "locally verified"
+      ]
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "91f3f503e2e91e9aa26dac7fef6544d138df47187dd22df064883894b7b358cd",
+    "value": "ea065b90f6b93bce3ceaf6d32fd5a153218029981318efe0e36a79c1672297bf7df4d6f597e5cb84ba060acd327e246d5921587219dfbb0a1497092e39b89203"
+  }
+}

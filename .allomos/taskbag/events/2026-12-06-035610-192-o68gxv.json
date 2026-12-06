@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:10Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A04-01",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**Outcome.** 文件分块经服务器中转发给每个勾选的接收方；接收方自动拼接成文件，自动保存并在“已收到”列表中可再次保存/打开。\n\n**Done means.** 自动化测试：发送端经 WebSocket 发送文件，两个接收端收到的字节与原文件 SHA-256 一致；浏览器中两个标签页互传成功。下线的设备收不到文件。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "22cd7071aadf502f88402171caa39dd4ab40b62e91938d402b64a9da15d41304",
+    "value": "522cbbcdacab7691a6f72ed607b5c47edb5977ca13b3611b217be74faaecb1813b0fff5df652e6692f2c2d70202a93749545a002f8afc63fea2e761121f8130d"
+  }
+}

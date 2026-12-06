@@ -1,8 +1,13 @@
 {
   "area": "A03",
+  "folders": [
+    "tosstoss-public"
+  ],
   "holder": "claude-plaza",
   "id": "A03-08",
-  "label": "locally verified",
+  "labels": [
+    "locally verified"
+  ],
   "state": "waiting",
   "title": "四个标签共用一个护眼的页面大背景色，只用卡片和强调色区分标签",
   "waiting_on": "已正式发布两个公网版本（2026-10-19，方案 A 米白纸色）。请在 https://tosstoss.mypals.workers.dev 切换四个标签，确认大背景一致、看着舒服；手机和深色模式各看一次",

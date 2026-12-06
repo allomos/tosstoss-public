@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:10Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A04-02",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**Outcome.** 发送和接收都显示进度条与状态（发送中、完成、失败）；多文件排队发送；发送端按接收端回执控制流量，几百 MB 文件不撑爆内存。\n\n**Done means.** 自动化测试传输 200MB 文件给两个接收端，校验一致；界面显示进度。对方中途下线时发送方看到失败。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "05cdb54891f2d08582b4e846890e457ec6f0f27880dcb94cf7b33e02d545c875",
+    "value": "40ab1dc87f55625aca8e73fa0e91d59ee17df2bd5b9703ad926bb703870341401e43cd2428f520981abebed14c0309f9afc9eae34c428811c1c286500e44440c"
+  }
+}

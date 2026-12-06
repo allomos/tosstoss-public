@@ -21,6 +21,10 @@ What every session must know, whatever its task. Keep it short, and change lines
 - Two servers share one page protocol: server.js (LAN) and worker/index.js (Cloudflare). A protocol change goes into both; run `npm test`, then `npm run test:cf` against `npm run dev:cf` (20 MB) and against `npm run dev:cf:unlimited`.
 - Node treats worker/index.js as CommonJS; check its syntax with `node --input-type=module --check < worker/index.js`.
 
+## Repositories
+
+- Code: https://github.com/allomos/tosstoss-public
+
 ## Where credentials live
 
 Never their values. Cloudflare: wrangler's OAuth login on this Mac (`npx wrangler whoami`); nothing in the repo. CF_BILLING_TOKEN: a Cloudflare API token (Account → Billing → Read, named tosstoss-billing-read) stored only as a secret on both Workers (`npx wrangler secret list --env=""`); the person keeps it in the dashboard (My Profile → API Tokens).
@@ -29,3 +33,10 @@ Never their values. Cloudflare: wrangler's OAuth login on this Mac (`npx wrangle
 
 AI agents whose rule files follow AGENTS.md (`alm guide agent-files`): agent, its file, date.
 - Claude Code: CLAUDE.md (imports AGENTS.md), 2026-10-17
+
+## History
+
+- 2026-12-06: tasks moved from the old allomos/4 taskbag into this one (report: docs/allomos-conversion.md).
+  The last commit that still holds the old taskbag, with its events and its handoff archive
+  (`.allomos/taskbag/handoffs/`), is `c5f3f86814812d6e8a29b8aa7449b373d0df7e76`:
+  `git show c5f3f86:.allomos/taskbag/handoffs/2026-10-18-0452-claude-plaza.md`.

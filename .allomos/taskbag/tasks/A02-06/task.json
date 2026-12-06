@@ -1,8 +1,14 @@
 {
   "area": "A02",
+  "folders": [
+    "tosstoss-public"
+  ],
+  "handoff_note": "等使用者在两台不同网络的真实设备上试广场（步骤见“等待内容”）；代码已部署，不用再合并或部署。\n\n（从旧交接 2026-10-18-0452-claude-plaza.md 搬来；作者 claude-plaza。交接写于合并和部署之前，任务的等待内容后来写明：已部署两个公网版本，2026-10-18。）\n\n**What changed.** On the internet version, \"谁能看到我\" now offers 局域网内公开 (the default) / 广场 / 下线. 隐身 is gone. The plaza runs in worker/index.js: `?plaza=1` puts a device on the Hub `plaza:N`, which holds 200 at most. Offers must be answered with `file-answer`. Signals are dropped. Files are capped at 20 MB, and each device may offer at most 20 per minute. A setTimeout keeps the Hub awake while an offer waits for an answer, and the Hub withdraws the offer after 65 s. On the page: transfer.js handles the asking / waiting state and the 接收 / 拒绝 buttons. app.js stores the choice in localStorage `tosstoss.place`.\n\n**Checked.** `npm test` passes. `npm run test:cf` passes against both dev:cf and dev:cf:unlimited (16 pass, 1 skipped). The new test \"quiet wait\" fails when the keep-awake timer is removed. In the browser preview, with two origins both in the plaza: accepting after a 15 s wait delivered the file intact, 拒绝 showed \"对方没有接收\" to the sender, and switching back to 局域网内公开 took the device out of the plaza.\n\n**Working branch:** `claude/plaza` (commit 5aaad17).\n\n**Open.** A02-04 (\"默认不显示我\") is replaced by this change, but it is held by claude-cloudflare, so the note could not be added. Whoever holds it should note that or drop it.",
   "holder": "claude-plaza",
   "id": "A02-06",
-  "label": "locally verified",
+  "labels": [
+    "locally verified"
+  ],
   "state": "waiting",
   "title": "公网版可以进入广场：所有选广场的设备互相可见，收文件前先确认",
   "waiting_on": "已部署两个公网版本（2026-10-18）。请在两台不同网络的真实设备上打开 https://tosstoss.mypals.workers.dev 都选“广场”，互发文件试“接收/拒绝”；确认默认是“局域网内公开”、没有“隐身”",

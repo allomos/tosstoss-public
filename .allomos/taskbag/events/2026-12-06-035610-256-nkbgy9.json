@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-06T03:56:10Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A04-02",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "发送方和接收方都能看到每个文件的传输进度，大文件也能稳定传完"
+    },
+    {
+      "field": "area",
+      "to": "A04"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "c8d71e6892a1dee213258521e677bcbca2ca151b45f9793b7e0b621731f37aa6",
+    "value": "b30ab3fbb24405e9cf98608dbde50518edae9c0c11291514328b608c531f9ac2a0f2eb98889a3a20e90b5f3ba26a794d9978b0ce28d1d3e685fc2781ac54870e"
+  }
+}

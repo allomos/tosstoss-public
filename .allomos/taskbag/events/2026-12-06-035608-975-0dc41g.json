@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-06T03:56:08Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A02-07",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "公网版有手动暂停开关：打开后所有页面显示“投桃暂停服务”"
+    },
+    {
+      "field": "area",
+      "to": "A02"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "a31c3f4b603dec435c1231aad02c27e84f1cf4b3f965d153fdf06ccab411200c",
+    "value": "aa8720a698dc3044bb6cda95587ccd640aa3893f80c44da5d4c0eb769f4b544eafe788f059ff397107fe9612f2f4b060a00346dcb534a52804c75bdb9abdbd00"
+  }
+}

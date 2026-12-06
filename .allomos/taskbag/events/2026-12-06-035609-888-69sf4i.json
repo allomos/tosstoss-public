@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-06T03:56:09Z",
+  "via": "alm",
+  "command": "describe",
+  "kind": "task",
+  "id": "A03-06",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "description",
+      "to": "**结果.** 点“下线”后，“我的设备”卡片下面的卡片（房间、在线设备、发送文件、传输记录等）都隐藏，只显示一个“你现在已下线”的标签；选回其他选项后恢复。\n\n**完成标准.** 公网版和局域网版都如此；下线时页面上只剩顶部栏、我的设备卡片（含标签栏）和已下线标签；上线后卡片恢复，传输记录还在；手机宽度正常。\n\n**备注.** 使用者 2026-10-18 提出（“点击下线之后，页面中下面的卡片都隐藏掉，只显示一个现在已经下线的标签”）。与 A03-05 改同一批文件，交给同一个会话（room-tab）在同一分支上接着做。\n"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "1e4cb50060896c2f1666494dee440e81da0223670a77ec43cce55eb909c9d2c5",
+    "value": "e78b1c4f0afd7ed310918f05cf6aa10671e656e417975908328ce282908e36f116376b056f85c803a55a4483b81c58a440060d96fd9f3076d49cf44abea7a30d"
+  }
+}

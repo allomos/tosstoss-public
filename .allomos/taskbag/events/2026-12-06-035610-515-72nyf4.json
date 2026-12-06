@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-06T03:56:10Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A04-04",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "勾选设备时就显示它是直连还是经服务器，大文件能否送到事先可见"
+    },
+    {
+      "field": "area",
+      "to": "A04"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "0851fe4dee74e777e393e517f53ab26f78bc897a4864d1f1de07036255ed5257",
+    "value": "de69f50553e72f026c17bf8ee623ce2c198848921ccdb58050ca057e0cbff43df280c086190212f46f23cedb4eee8e4a30195d9383ab43883b121be047d5cf03"
+  }
+}

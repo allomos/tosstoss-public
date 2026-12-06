@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-06T03:56:08Z",
+  "via": "alm",
+  "command": "add task",
+  "kind": "task",
+  "id": "A02-05",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "title",
+      "to": "公网发布两个版本：默认网址每个文件最大 20 MB，另一个专用网址不限大小"
+    },
+    {
+      "field": "area",
+      "to": "A02"
+    },
+    {
+      "field": "folders",
+      "to": [
+        "tosstoss-public"
+      ]
+    },
+    {
+      "field": "state",
+      "to": "backlog"
+    },
+    {
+      "field": "base_branch",
+      "to": "main"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "3900ac445a83debc79d5f395e65596b777b849ae5f4a824e8c3b913ddb92b5a3",
+    "value": "4e43b3bfc9c6e0f20820e4292429ca83a208351604b7866b8321cda695e9b4e26bc4dacb7b1d52245a02089ae630f0ae270e9ba3b921e90b2d37972278505901"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-06T03:55:51Z",
+  "via": "alm",
+  "command": "add iteration",
+  "kind": "iteration",
+  "id": "I01",
+  "agent": "claude",
+  "tool": "claude_app",
+  "actor": {
+    "session": "bb61da63-36d5-4f14-9d3c-2a93862bdcb4",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permission_mode": "auto",
+    "rules": "c2801f04c6999025a4d0d9cee71d91efe8f1275f",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "name",
+      "to": "v0.1 最小可用：发现、勾选、发送、自动接收"
+    },
+    {
+      "field": "order",
+      "to": 1
+    },
+    {
+      "field": "release",
+      "to": "v0.1"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "feee211204bd5c9090716e65d96f640f3bb2dc1565109c7770024e0419c0e819",
+    "value": "bc01fbeaf259eea0f3e04ce203438c20db6a29933275daa30d55cc40a74f8cb5f9bea41e21471c9cfff4a1ffe7867dfe58ff45ad0a093255e0e3afaebc638007"
+  }
+}
