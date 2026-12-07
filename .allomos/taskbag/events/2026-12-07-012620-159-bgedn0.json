@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-07T01:26:20Z",
+  "by": "claude-desc-takeover",
+  "via": "alm",
+  "command": "exception",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_cli",
+  "actor": {
+    "session": "30d4cb4e-fc4c-46c5-a08d-3f72b9b3465c",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "exception",
+      "from": {
+        "id": "ex-stn2qu",
+        "kind": "without_human_check",
+        "why": "四项完成标准逐条核对已过：GitHub 仓库描述已是新说法（gh repo view 实测）、README 开头与「启动局域网版」一节已如实、package.json 与其余文档没有残留「只能局域网」的说法；改动在提交 a3edf19，已推送。剩下的只是批准者自己在 GitHub 上看一眼。"
+      },
+      "to": {
+        "accepted_by": "批准者",
+        "id": "ex-stn2qu",
+        "kind": "without_human_check",
+        "why": "四项完成标准逐条核对已过：GitHub 仓库描述已是新说法（gh repo view 实测）、README 开头与「启动局域网版」一节已如实、package.json 与其余文档没有残留「只能局域网」的说法；改动在提交 a3edf19，已推送。剩下的只是批准者自己在 GitHub 上看一眼。"
+      }
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "3bcb8b9f13a7a89e6869098e6a3ab909981e3cea7e1f46cb821b65766631fe6a",
+    "value": "b471d9d5cbfd9440dc139992a3322fae4bf8644b0e0605f3ca570484fb6e8a06696ebd69984a355787f066d303ea0561a29e4d8c51f5ad7d30ec06a7de64c90e"
+  }
+}
