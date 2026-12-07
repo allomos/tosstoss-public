@@ -1,0 +1,34 @@
+{
+  "at": "2026-12-07T01:12:10Z",
+  "by": "claude-desc-takeover",
+  "via": "alm",
+  "command": "handoff",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_cli",
+  "actor": {
+    "session": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "handoff_note",
+      "to": "任务已完成，只等批准者自己在 GitHub 上看一眼（约 2 分钟，步骤见任务的检查步骤），没有其他事要做。\n\n**谁做什么**：批准者打开 https://github.com/allomos/tosstoss-public ，确认右上角的仓库描述和 README 开头都写明了「同一网络内和互联网上都能用」（公网版网址、房间、广场），没有「只能局域网」的旧说法；对得上就说一声，我们记 checked。若哪一条不对，告我，我在分支上改。\n\n**这个会话做了什么**：这次是从 tosstoss-description-fix 换肩接手（用 --take）。接手后没有改动任何项目文件——原会话的工作都已经推送，四条完成标准我逐条核对过：GitHub 仓库描述实测已是新说法（gh repo view）、README 第 3–6 行和第 8–17 行「启动局域网版」已如实、package.json 第 4 行 description 已改、README 其余部分与 docs/、README-allomos.md、public/i18n.js 里没有残留的「只能局域网」说法（应用内的「局域网公开」等文案是描述那一个模式的，本来就该这么写）。风险记为 high（H1：改 GitHub 仓库描述是已生效的对外操作；另含 M2、M3），因该项目没有开启「高风险必须人工检查」这条限制，按 AGENTS.md 用 --without-human-check 收尾，检查步骤已附。\n\n**技术细节**：文字改动在提交 a3edf19（README.md、package.json），已在 main；GitHub 描述已生效：投桃 Tosstoss — send files between devices from the browser, on the same network or over the internet。工作分支就是 base 分支 main，没有需要合并的东西，也没有为本任务另开工作树（alm 也提示「You work on main itself」）。接手前的推送是 9d4e2cd，接手后本会话推了 de50531（claim）、f9b542d（classify）、f1edfc9（done）。异常记录 ex-stn2qu（未做人工检查就完成）还没有指定接受人，批准者认可时说一声名字即可。"
+    },
+    {
+      "field": "handed_off_by",
+      "to": "claude-desc-takeover"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "b9508b0d44cddeeb609bbcc748f1e612bf15a0eb1bc2603e2b731f5ecbab0984",
+    "value": "7d036ec0e528e13b713d1829b3147ec4f0eee8fe4ee061df500da9423e3228d9e35fa06c5b39d19347cff97105ca143cb0d7735cbdd3dbe3ad3afff78490bb0d"
+  }
+}
