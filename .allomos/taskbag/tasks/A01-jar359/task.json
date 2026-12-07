@@ -5,6 +5,7 @@
     "tosstoss-public"
   ],
   "holder": "claude-desc-takeover",
+  "human_check_steps": "# 怎么检查（约 2 分钟）\n\n最重要的一步是第 1 步：以外部读者的身份看 GitHub 上这个仓库的第一眼印象。\n\n1. **GitHub 仓库第一屏（约 30 秒）**：在浏览器打开 https://github.com/allomos/tosstoss-public\n   - 右上角「About」的仓库描述应为：\n     `投桃 Tosstoss — send files between devices from the browser, on the same network or over the internet`\n   - 页面上不应再出现 \"on the same network\" 这种只说局域网的旧描述（旧描述是\n     \"send files between devices on the same network, from the browser\"）。\n\n2. **README 开头（约 30 秒）**：同一个页面往下滚，看 README 的标题和开头两条：\n   - 第一句应写「同一网络内和互联网上都能用」。\n   - 第一条要点是「公网版」，给出网址 https://tosstoss.mypals.workers.dev ，并提到房间（房间码、链接、二维码）和广场。\n   - 第二条要点是「局域网版」，`npm start`，文件不出局域网。\n\n3. **「启动局域网版」一节（约 20 秒）**：这一节开头应写着「只用公网版的话不需要这一步」，\n   不再让人以为必须先在自己电脑上跑起来才能用。\n\n4. **顺手确认公网版还活着（约 20 秒，可选）**：打开 https://tosstoss.mypals.workers.dev ，\n   页面能正常打开、能看到「我的设备」即可。\n\n5. **package.json（约 10 秒）**：仓库里 `package.json` 第 4 行 description 应为\n   `投桃 Tosstoss — 在浏览器里互传文件，同一网络内和互联网上都能用`。\n\n没有需要改的地方：以上都是已经生效的现状（GitHub 描述已改并生效；README 与 package.json 的\n改动在提交 a3edf19，已推送）。如果哪一条和上面写的不一样，告诉我，我在任务分支上改。\n",
   "id": "A01-jar359",
   "iteration": "I01",
   "labels": [
@@ -17,6 +18,7 @@
     "id": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
     "kind": "terminal"
   },
-  "state": "in_progress",
-  "title": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网"
+  "state": "done",
+  "title": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网",
+  "without_human_check": "四项完成标准逐条核对已过：GitHub 仓库描述已是新说法（gh repo view 实测）、README 开头与「启动局域网版」一节已如实、package.json 与其余文档没有残留「只能局域网」的说法；改动在提交 a3edf19，已推送。剩下的只是批准者自己在 GitHub 上看一眼。"
 }
