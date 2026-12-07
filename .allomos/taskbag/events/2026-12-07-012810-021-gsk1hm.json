@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-07T01:28:10Z",
+  "by": "claude-desc-takeover",
+  "via": "alm",
+  "command": "change iteration",
+  "kind": "iteration",
+  "id": "I01",
+  "agent": "claude",
+  "tool": "claude_cli",
+  "actor": {
+    "session": "30d4cb4e-fc4c-46c5-a08d-3f72b9b3465c",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "state",
+      "to": "closed"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "70f28c880f20fb000c01ffd709a812e66142a2f93a8ce0c4dc0f35c16544d89c",
+    "value": "fde430f36365b6a69a28fab07c64b55075a47da2c451e1bb76c6498d351c59f532dacfc85ddf8335f05ca04b2d305c640cd20f493c1862a830b54f284b70830c"
+  }
+}
