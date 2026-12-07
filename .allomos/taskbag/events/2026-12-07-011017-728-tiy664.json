@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-07T01:10:17Z",
+  "by": "claude-desc-takeover",
+  "via": "alm",
+  "command": "claim",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_cli",
+  "actor": {
+    "session": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "state",
+      "from": "waiting",
+      "to": "in_progress"
+    },
+    {
+      "field": "holder",
+      "from": "tosstoss-description-fix",
+      "to": "claude-desc-takeover"
+    },
+    {
+      "field": "session",
+      "to": {
+        "agent": "claude-code",
+        "by": "claude-desc-takeover",
+        "folder": ".",
+        "id": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
+        "kind": "terminal"
+      }
+    },
+    {
+      "field": "waiting_on",
+      "from": "在 GitHub 打开 allomos/tosstoss-public：仓库描述和 README 开头写着可以在互联网上传文件（公网版、房间、广场），没有“只能局域网”的说法"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "1ff164c9e83d86bc7882b2a71d810936260bd81a50bf60d07e859b0a1c6011bc",
+    "value": "26ebccbd40d4ea374d97960c66c22f60ec862fa7bc30fffe435610fa56b1c29447bcd84167a79b5b3f1c9a97c87fd3799d0c15f5fb484eceb705482edf80fe0a"
+  }
+}

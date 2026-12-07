@@ -4,13 +4,19 @@
   "folders": [
     "tosstoss-public"
   ],
-  "holder": "tosstoss-description-fix",
+  "holder": "claude-desc-takeover",
   "id": "A01-jar359",
   "iteration": "I01",
   "labels": [
     "deployed and verified"
   ],
-  "state": "waiting",
-  "title": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网",
-  "waiting_on": "在 GitHub 打开 allomos/tosstoss-public：仓库描述和 README 开头写着可以在互联网上传文件（公网版、房间、广场），没有“只能局域网”的说法"
+  "session": {
+    "agent": "claude-code",
+    "by": "claude-desc-takeover",
+    "folder": ".",
+    "id": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
+    "kind": "terminal"
+  },
+  "state": "in_progress",
+  "title": "外部读者在 GitHub 仓库描述和 README 上看到投桃能在互联网上传文件，而不是只能局域网"
 }
