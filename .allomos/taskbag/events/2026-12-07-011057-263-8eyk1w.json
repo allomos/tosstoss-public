@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-07T01:10:57Z",
+  "by": "claude-desc-takeover",
+  "via": "alm",
+  "command": "classify",
+  "kind": "task",
+  "id": "A01-jar359",
+  "agent": "claude",
+  "tool": "claude_cli",
+  "actor": {
+    "session": "b2185b37-529f-4ba6-9c4d-f0ccc0b484c9",
+    "model": "unknown",
+    "effort": "medium",
+    "permission_mode": "unknown",
+    "rules": "unknown",
+    "alm": "0.1.89"
+  },
+  "for": "p-fpy5uv",
+  "changes": [
+    {
+      "field": "risk",
+      "to": "high"
+    },
+    {
+      "field": "touches",
+      "to": [
+        "production"
+      ]
+    },
+    {
+      "field": "reason",
+      "to": "改 GitHub 仓库描述是对外的、外部读者可见的操作（H1 外部效果），且已生效在真实仓库上；其余是 README/package.json 文字（M3 用户可见措辞）"
+    }
+  ],
+  "sig": {
+    "key": "k-12fc0202d33e3222",
+    "prev": "062d33fe8fb0b72bdd86e9c30bde2635de9d099233ec29253568159857ff67b0",
+    "value": "2ec734e317e9abe141c60587ed23cb4d42af6280252c15d551f5a3561a9770aa20e65fd0067e42a54380db219c370db7564de4554facebfb894b932bcfc1490f"
+  }
+}
